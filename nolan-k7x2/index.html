@@ -27,13 +27,15 @@
                      | "unaware" (no high-ticket offer yet: shows the designed offer card, swaps the headline, and adds the on-page bridge that walks the creator from "what problem?" to "show me the funnel").
        brand       : optional agency branding. logo (path/URL) and/or name for the top-left lockup; url; footer line.
        caseStudies : optional. [{ youtube: "VIDEO_ID" | image: "path", result: "$48k in 30 days", title: "...", text: "..." }]
+       analytics   : pitch tracking (track.js). { umami: "<website-id>" } from house/HOUSE.md. Empty = off. Add ?track-debug to see events in the console.
     ============================================================================== */
     window.PITCH_CONFIG = {
       heroEmbed: "https://www.tella.tv/video/vid_cmviyrr1600cv08lbbv0hg960/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       calendly: "https://cal.com/adam-searle-0gmehs/30min",
       mode: (new URLSearchParams(location.search).get("mode") || "unaware"),
       brand: { logo: "nobulabslogo.png", name: "Nobu Labs", url: "https://nobulabs.org/", footer: "Nolan Launch Funnel · Nobu Labs" },
-      caseStudies: []
+      caseStudies: [],
+      analytics: { umami: "6d9a4ea6-5f62-46b8-91f1-3c5a5c251182" }
     };
   </script>
 </head>
@@ -362,5 +364,6 @@
   <script src="assets/vendor/gsap.min.js"></script>
   <script src="assets/vendor/ScrollTrigger.min.js"></script>
   <script src="main.js"></script>
+  <script src="track.js"></script>
 </body>
 </html>
